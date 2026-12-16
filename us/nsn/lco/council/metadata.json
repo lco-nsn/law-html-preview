@@ -2,7 +2,7 @@
   "meta": {
     "build": {
       "build-date": "2026-11-26",
-      "ci-build-number": "1.0.154",
+      "ci-build-number": "1.0.155",
       "ci-project": "lco-nsn/law-xml",
       "codified-date": "2026-11-03",
       "platform": {
@@ -11,11 +11,11 @@
       },
       "repositories": [
         {
-          "commit": "de802b2251c4e1f60bc4bee8a27953fdaad80aac",
+          "commit": "b2210e2b80ba9e1bde39f359041a50f80d84e686",
           "name": "lco-nsn/law-xml"
         },
         {
-          "commit": "29c5ccc3303c957692692e4d7dbeb57db8025b6d",
+          "commit": "2e211e503f1304a94dc46609776407e6c06c27e5",
           "name": "lco-nsn/law-xml-codified-preview"
         }
       ],
